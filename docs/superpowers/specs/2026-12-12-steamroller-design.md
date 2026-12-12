@@ -7,7 +7,8 @@
 > Where the original flattened Python's errors, `steamroller` flattens Rust's —
 > both the ones at runtime and the ones the compiler is so smug about.
 
-Status: **DESIGN — awaiting operator approval.** Nothing is built yet.
+Status: **DESIGN — operator-approved 2026-12-12** (operator: "godkänt, kör
+vidare"). Build proceeds slice by slice via the agent pipeline; see §10.
 Date: 2026-12-12. Toolchain measured: nightly `rustc 1.102.0` (x86_64), `cc 14.2`.
 
 ---
