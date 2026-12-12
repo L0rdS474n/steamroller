@@ -1,0 +1,14 @@
+# Rust build output
+/target
+**/*.rs.bk
+*.pdb
+
+# steamroller's own scratch area — the build tool copies crates here so it can
+# bully the copy instead of your real source. None of that belongs in git.
+/.steamroller-scratch/
+*.steamroller.tmp/
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
