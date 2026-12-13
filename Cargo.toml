@@ -1,0 +1,19 @@
+# steamroller is a joke, not for production. This is the slice-1 workspace:
+# three crates that build green but empty. No feature logic lives here yet.
+[workspace]
+resolver = "2"
+members = [
+    "crates/steamroller",
+    "crates/steamroller-macros",
+    "crates/cargo-steamroller",
+]
+
+# Shared metadata, inherited by every member via `*.workspace = true`. `publish`
+# is false everywhere so nothing in this workspace can reach a registry by
+# accident; the names are only claimed at the operator-gated publish slice.
+[workspace.package]
+version = "0.0.0"
+edition = "2021"
+license = "WTFPL"
+repository = "https://github.com/L0rdS474n/steamroller"
+publish = false

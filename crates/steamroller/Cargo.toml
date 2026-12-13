@@ -1,0 +1,10 @@
+# The facade library users would one day `cargo add`. In slice 1 it is empty and
+# depends on nothing -- it does NOT yet re-export the macros crate (that edge
+# arrives with the runtime slice).
+[package]
+name = "steamroller"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
