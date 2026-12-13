@@ -1,0 +1,10 @@
+# The `cargo steamroller` build tool. The package name makes cargo resolve
+# `cargo steamroller` to the `cargo-steamroller` binary built from src/main.rs.
+# It depends on neither library crate: the tool is a standalone application.
+[package]
+name = "cargo-steamroller"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
