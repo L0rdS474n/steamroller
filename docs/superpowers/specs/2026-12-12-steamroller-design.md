@@ -34,7 +34,7 @@ is a genuinely broken crate that `cargo steamroller` bullies into running.
 ## 2. Goals
 
 - **G1 — Runtime steamroller (library).** A `#[steamroller]` attribute, a
-  `steamroller! { … }` block macro, and a `#[steamroller::main]` entry attribute
+  `steamroll! { … }` block macro, and a `#[steamroller::main]` entry attribute
   that keep execution going past recoverable failures.
 - **G2 — Build steamroller (`cargo steamroller`).** A cargo subcommand that
   makes a non-compiling crate compile — and optionally run — *by working on a
@@ -99,7 +99,7 @@ The faithful Rust translation of fuckit.py's "wrap every statement in
 try/except." fuckit.py rewrote the AST so each statement sat in its own silencer;
 we do the same with a proc-macro over the function/block body.
 
-- **`#[steamroller]` on a fn / `steamroller! { … }` block:** a proc-macro
+- **`#[steamroller]` on a fn / `steamroll! { … }` block:** a proc-macro
   (`syn`/`quote`) that rewrites the body so **each top-level statement runs in
   its own `std::panic::catch_unwind`**, and a panicking statement is skipped so
   the next one still runs — the genuine "skip the line that errored, keep going"
